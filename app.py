@@ -220,7 +220,9 @@ if st.button("Predict Loan Approval"):
         st.error("❌ Loan Rejected")
 
     #GenAI Implementation
-    genai.configure(api_key=st.secrets["GEMINI_API"]
+    genai.configure(api_key=st.secrets["GEMINI_API_KEY"])
+    model_ai = genai.GenerativeModel("gemini-3.5-flash")
+
     prompt = f"""
     Loan Prediction: {prediction}
 
