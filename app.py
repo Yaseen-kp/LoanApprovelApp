@@ -209,9 +209,7 @@ if st.button("Predict Loan Approval"):
         "luxury_assets_value": luxury_assets_value,
         "bank_asset_value": bank_asset_value
     }
-    prediction
-
-= predict_loan(user_data)
+    prediction = predict_loan(user_data)
     st.subheader("Prediction")
 
     if prediction == "Approved":
